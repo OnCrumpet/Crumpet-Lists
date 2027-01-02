@@ -11,3 +11,12 @@ which holds only its newest files.
 
 There is no music and no podcast in here, only what they are called and where they are. The
 scripts that make the lists are in [Crumpet Fetch](https://github.com/OnCrumpet/Crumpet-Fetch).
+
+## Licence
+
+What Crumpet made here, the lists as they are put together and the files that make them, is
+given to everyone under [CC0 1.0](LICENSE): use it for anything, without asking or naming us.
+
+That can't cover what others wrote. The names and the short descriptions of podcasts are their
+makers' own words, in the list so that a show can be found, and the pictures it gives the
+addresses of are theirs too. Podcast Index offers its index "for free, for any use".

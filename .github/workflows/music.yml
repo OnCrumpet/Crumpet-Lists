@@ -85,6 +85,6 @@ jobs:
           git init -q -b published-music
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          printf 'The artists, albums and songs that Crumpet apps know, made each month from the open data (CC0) of\nhttps://musicbrainz.org and https://listenbrainz.org by scripts/music.py in Crumpet Fetch.\n' > README.md
+          printf 'The artists, albums and songs that Crumpet apps know, made each month from the open data (CC0) of\nhttps://musicbrainz.org and https://listenbrainz.org by scripts/music.py in Crumpet Fetch.\n\nThe list is CC0 1.0 as well.\n' > README.md
           git add . && git commit -qm "Music, $(date -u +%F)"
           git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}" published-music
