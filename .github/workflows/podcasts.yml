@@ -52,6 +52,6 @@ jobs:
           git init -q -b published-podcasts
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          printf 'The podcasts that Crumpet apps know, one file for all: made each week from\nhttps://podcastindex.org and https://www.wikidata.org by scripts/podcasts.py in Crumpet Fetch.\n' > README.md
+          printf 'The podcasts that Crumpet apps know, one file for all: made each week from\nhttps://podcastindex.org and https://www.wikidata.org by scripts/podcasts.py in Crumpet Fetch.\n\nThe list is CC0 1.0. The names and descriptions in it are the words of those who make the podcasts.\n' > README.md
           git add . && git commit -qm "Podcasts, $(date -u +%F)"
           git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}" published-podcasts
